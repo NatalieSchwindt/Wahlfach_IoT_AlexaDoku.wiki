@@ -17,5 +17,4 @@ _Test_ <br>
 ## Überschrift
 ## test
 
-![Alt-Text](C:/Users/nschwind/Desktop/Test.jpg)
 
