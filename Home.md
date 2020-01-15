@@ -1,20 +1,10 @@
-Das ist eine große Überschrift -- TestAdrian  TestElif
+Das macht Richard
 ====
 
 Nützliches zur Syntax: http://markdown-syntax.de/Syntax/Ueberschriften/ <br>
 
 
-Hier sollte stehen um was es bei unserem Projekt geht :) <br>
+Hier sollte stehen um was es bei unserem Projekt geht. Ein cooler Aufhänger quasi :) <br>
 
-Das ist ein Test für eine mittelgroße Überschrift   <br>
-----------
-<h2>Das ist ein Test alternativ für mittelgroß <h2> <br>
-
-**Test** <br>
-
-_Test_ <br>
-
-## Überschrift
-## test
 
 
